@@ -1,3 +1,4 @@
+import CurriculumPreview from "./components/sections/CurriculumPreview"
 import { useEffect, useRef, useState } from "react"
 import type { GameType } from "./data/gameData"
 import Header from "./components/layout/Header"
@@ -206,7 +207,12 @@ function App() {
           onOpenReviews={() => openPeopleAndScrollTo("reviews")}
         />
 
-        {activeSection === null && <MOUSection />}
+        {activeSection === null && (
+          <>
+            <CurriculumPreview />
+            <MOUSection />
+          </>
+        )}
 
         <div id="page-content" ref={pageRef}>
           {activeSection === "academy" && (
