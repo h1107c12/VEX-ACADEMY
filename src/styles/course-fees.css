@@ -1,0 +1,172 @@
+.course-fees {
+  margin-top: 36px;
+  padding-top: 30px;
+  border-top: 1px solid #788fb84a;
+  color: #eaf1ff;
+}
+
+.course-fees > header > span {
+  color: var(--course-color, #92cbff);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.course-fees > header > h3 {
+  margin: 12px 0;
+  font-size: 25px;
+  line-height: 1.6;
+}
+
+.course-fees > header > p {
+  margin: 0 0 22px;
+  color: #b2c4df;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.course-fees__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.course-fees__group {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #6c86b359;
+  border-radius: 14px;
+  background: #0b172d;
+}
+
+.course-fees__group h4 {
+  margin: 0;
+  padding: 16px 18px;
+  background: linear-gradient(110deg, #234a78, #43356b);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.course-fees__note {
+  margin: 0;
+  padding: 14px 16px 0;
+  color: #b8d9ff;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.course-fees table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.course-fees thead {
+  color: #99aecf;
+  font-size: 11px;
+}
+
+.course-fees th,
+.course-fees td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #637ca32e;
+  text-align: left;
+  line-height: 1.65;
+}
+
+.course-fees tbody th {
+  color: #c6d4eb;
+  font-weight: 400;
+  word-break: keep-all;
+}
+
+.course-fees td {
+  color: #fff;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.course-fees thead th:last-child {
+  text-align: right;
+}
+
+.course-fees tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.course-fees__discount {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid #a59af078;
+  border-radius: 14px;
+  background: linear-gradient(110deg, #1b2c4a, #2b2042);
+}
+
+.course-fees__discount > span {
+  color: #afa8f5;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.course-fees__discount strong {
+  font-size: 16px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.course-fees__discount p,
+.course-fees__footer {
+  margin: 0;
+  color: #b4c4de;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.course-fees__footer {
+  margin-top: 14px;
+}
+
+.course-fees__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.course-preview {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 1000px) {
+  .course-fees__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .course-fees table {
+    font-size: 14px;
+  }
+
+  .course-fees th,
+  .course-fees td {
+    padding: 14px 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .course-fees table {
+    font-size: 12px;
+  }
+
+  .course-fees th,
+  .course-fees td {
+    padding: 12px 10px;
+  }
+}

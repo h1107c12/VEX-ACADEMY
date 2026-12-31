@@ -1,3 +1,4 @@
+import CourseFees from "./CourseFees"
 import { useEffect, useRef, useState } from "react"
 import { academyData } from "../../data/academyData"
 import "../../styles/curriculum-preview.css"
@@ -102,6 +103,8 @@ function CurriculumDetail({ gameKey, onClose }: DetailProps) {
               </article>
             ))}
           </div>
+
+          <CourseFees gameKey={gameKey} />
         </div>
       </div>
     </dialog>
