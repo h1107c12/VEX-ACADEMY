@@ -1,3 +1,4 @@
+import ActivityGallery from "./components/sections/ActivityGallery"
 import CurriculumPreview from "./components/sections/CurriculumPreview"
 import { useEffect, useRef, useState } from "react"
 import type { GameType } from "./data/gameData"
@@ -210,6 +211,7 @@ function App() {
         {activeSection === null && (
           <>
             <CurriculumPreview />
+            <ActivityGallery />
             <MOUSection />
           </>
         )}
