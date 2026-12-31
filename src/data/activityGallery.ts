@@ -34,7 +34,7 @@ export const activityGallery: ActivityCategory[] = [
     eyebrow: "PUBG PC FIRST TEAM",
     title: "프로팀의 경험을 교육 가까이",
     description:
-      "Vex E-Sports는 PUBG PC 1군 프로팀을 운영합니다.\n\n리그 무대에서 쌓은 경험과 현역 지도진의 시선을 아카데미 교육으로 연결합니다.\n\n발로란트를 비롯한 종목 확장도 이어가고 있습니다.",
+      "PUBG PC 프로 무대에서 도전을 이어가는 Vex E-Sports.\n\n선수들이 현장에서 쌓아가는 경험을 아카데미의 배움으로 연결하며, 발로란트를 비롯한 새로운 종목으로도 이야기를 넓혀가고 있습니다.\n\n경기장 안팎에서 이어질 벡스의 다음 도전을 함께 응원해주세요.",
     photos: photos("1군 프로 활동", [
       // 상반기: 흰색 유니폼
       ["KakaoTalk_20261231_101534646.jpg", "PUBG PC 1군 상반기 로스터", "2026 상반기"],
@@ -68,7 +68,7 @@ export const activityGallery: ActivityCategory[] = [
     eyebrow: "PUBG PC LEAGUE RESULTS",
     title: "리그 무대에 남긴 기록",
     description:
-      "PUBG PC 1군 프로팀의 매치 결과와 리그 순위를 확인하세요.\n\n상반기 기록부터 하반기 기록 순서로 소개합니다.",
+      "치열했던 경기, 끝까지 집중했던 순간, 그리고 팀으로 함께 만들어낸 결과들.\n\n리그 무대에 남긴 벡스의 발자취를 만나보세요. 앞으로 더해질 새로운 기록도 함께 지켜봐주세요.",
     photos: photos("프로리그 성적", [
       // 상반기
       ["KakaoTalk_20261231_104832481.png", "주간 매치 기록", "2026 상반기"],
@@ -92,7 +92,7 @@ export const activityGallery: ActivityCategory[] = [
     eyebrow: "NEXT STEP WITH VEX",
     title: "배운 플레이를 실전 경험으로",
     description:
-      "기본기를 다지는 교육에서 팀으로 호흡을 맞추는 경험까지.\n\n2군과 아카데미의 활동을 통해 다음 목표를 준비합니다.\n\n프로팀 테스트나 대회 참여는 개인 역량과 운영 일정에 따라 상담 후 안내합니다.",
+      "좋아하는 게임이 나의 다음 목표가 될 수 있도록.\n\n기본기를 배우고, 팀원들과 호흡을 맞추고, 실전에 도전하며 자신만의 가능성을 찾아갑니다.\n\n프로를 꿈꾸는 유망주도, 더 잘하고 싶은 플레이어도. 벡스와 함께 다음 한 걸음을 준비해보세요.",
     photos: photos("2군&아카데미", [
       ["KakaoTalk_20261231_101514762.jpg", "아카데미 선수들의 경기 준비"],
       ["KakaoTalk_20261231_101516396.jpg", "팀으로 호흡을 맞추는 시간"],
@@ -106,7 +106,7 @@ export const activityGallery: ActivityCategory[] = [
     eyebrow: "TRAINING ENVIRONMENT",
     title: "함께 훈련하고 플레이를 나누는 공간",
     description:
-      "개인 연습과 팀 소통이 이어지는 구단 연습 공간입니다.\n\n온라인 수강과 오프라인 시설 이용은 별개이며, 이용 가능 여부는 수강 상담에서 확인해주세요.",
+      "함께 연습하고, 서로의 플레이를 돌아보며 같은 꿈을 키워가는 공간입니다.\n\n오늘은 아쉬웠던 플레이가 내일은 자신 있는 플레이가 될 수 있도록. 작은 연습과 도전이 쌓여 더 큰 무대로 향하는 힘이 되길 바랍니다.\n\n벡스는 이곳에서 꿈을 향해 나아가는 선수들의 하루를 함께 만들어갑니다.",
     photos: photos("구단 연습실", [
       ["KakaoTalk_20261231_103022698.jpg", "구단 연습실 전경"],
       ["KakaoTalk_20261231_101742667.png", "일상 속 훈련 공간"],
@@ -118,7 +118,7 @@ export const activityGallery: ActivityCategory[] = [
     eyebrow: "PLAY TOGETHER",
     title: "경기 밖에서도 이어지는 만남",
     description:
-      "파트너 스트리머와 프로 선수들이 콘텐츠로 만납니다.\n\n합동 방송과 코칭 콘텐츠를 통해 벡스의 플레이와 이야기를 더 가까이 전합니다.",
+      "경기장에서 보던 선수들의 또 다른 모습이 궁금하다면?\n\n파트너 스트리머와 함께하는 방송부터 유쾌한 도전과 코칭 콘텐츠까지. 게임을 즐기는 다양한 순간 속에서 벡스를 만나보세요.\n\n콘텐츠를 통해 하나씩 보여드릴 벡스의 새로운 모습도 함께 지켜봐주세요!",
     photos: photos("스트리머 연계", [
       ["KakaoTalk_20261231_104216388.png", "밍진느와 함께한 콘텐츠"],
       ["KakaoTalk_20261231_104217846.png", "선수와 함께하는 원데이 콘텐츠"],
