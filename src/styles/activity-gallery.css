@@ -468,3 +468,10 @@
     max-width: calc(100vw - 28px);
   }
 }
+/* 설명에 입력한 문단 구분을 화면에도 표시 */
+.activity-gallery__copy > p {
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-height: 1.9;
+}
