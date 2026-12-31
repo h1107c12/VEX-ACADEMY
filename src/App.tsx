@@ -128,7 +128,77 @@ function App() {
       behavior: "smooth",
     })
   }
+  useEffect(() => {
+    const handleHash = () => {
+      if (
+        ["#vex-activities", "#course-preview"].includes(
+          window.location.hash,
+        )
+      ) {
+        setActiveSection(null)
+      }
+    }
 
+    window.addEventListener("hashchange", handleHash)
+    handleHash()
+
+    return () => {
+      window.removeEventListener("hashchange", handleHash)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (activeSection !== null) return
+
+    let cancelled = false
+    let navigationId = 0
+
+    const scrollFromHash = async () => {
+      const currentNavigation = ++navigationId
+      const id = window.location.hash.slice(1)
+
+      if (!["vex-activities", "course-preview"].includes(id)) {
+        return
+      }
+
+      const target = await waitForElement(id)
+
+      await waitForImages("#top img", 1500)
+
+      await Promise.race([
+        document.fonts.ready,
+        new Promise<void>((resolve) => {
+          window.setTimeout(resolve, 1200)
+        }),
+      ])
+
+      await waitForFrames(2)
+
+      if (
+        cancelled ||
+        currentNavigation !== navigationId ||
+        !target
+      ) {
+        return
+      }
+
+      target.scrollIntoView({
+        block: "start",
+        behavior: "instant",
+      })
+    }
+
+    void scrollFromHash()
+    window.addEventListener("hashchange", scrollFromHash)
+
+    return () => {
+      cancelled = true
+      window.removeEventListener(
+        "hashchange",
+        scrollFromHash,
+      )
+    }
+  }, [activeSection])
   const openPartners = () => {
     pendingPeopleTargetRef.current = null
     pendingPartnersRef.current = true
